@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c2d12,50:ea580c,100:fbbf24&height=210&section=header&text=NestFix&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Home%20Services%20Booking%20%26%20Professional%20Verification%20Platform&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="NestFix Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c2d12,50:ea580c,100:fbbf24&height=210&section=header&text=NestFix&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Home%20Services%20Booking%20and%20Professional%20Verification%20Platform&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="NestFix Banner" />
 
 <p>
   <a href="https://github.com/j-pushkaraj/NestFix/stargazers"><img src="https://img.shields.io/github/stars/j-pushkaraj/NestFix?style=for-the-badge&color=ea580c&logo=github" alt="GitHub Stars" /></a>
@@ -124,7 +124,7 @@ flowchart LR
 | **Backend Framework** | ![Flask](https://img.shields.io/badge/Flask-3.0-000000?style=flat-square&logo=flask&logoColor=white) | Server-side routing, session authentication, and file upload handling |
 | **ORM & Migrations** | ![SQLAlchemy](https://img.shields.io/badge/Flask--SQLAlchemy-3.1-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white) ![Flask-Migrate](https://img.shields.io/badge/Flask--Migrate-4.0-ea580c?style=flat-square&logo=alembic&logoColor=white) | Relational schema modeling and Alembic database migrations |
 | **Database** | ![SQLite](https://img.shields.io/badge/SQLite-WAL_Mode-003B57?style=flat-square&logo=sqlite&logoColor=white) | Lightweight relational storage configured with `PRAGMA journal_mode=WAL` |
-| **Frontend & Animation** | ![Bootstrap](https://img.shields.io/badge/Bootstrap-5_%2F_4-7952B3?style=flat-square&logo=bootstrap&logoColor=white) ![AOS](https://img.shields.io/badge/AOS-2.3-f59e0b?style=flat-square&logo=css3&logoColor=white) | Responsive cards, modals, and scroll-triggered UI animations |
+| **Frontend & Animation** | ![Bootstrap](https://img.shields.io/badge/Bootstrap-5_%20_4-7952B3?style=flat-square&logo=bootstrap&logoColor=white) ![AOS](https://img.shields.io/badge/AOS-2.3-f59e0b?style=flat-square&logo=css3&logoColor=white) | Responsive cards, modals, and scroll-triggered UI animations |
 | **Notifications & Security** | ![SMTP](https://img.shields.io/badge/smtplib_TLS_%2B_secrets-ea580c?style=flat-square&logo=gmail&logoColor=white) | Cryptographic password generation (`secrets`) and automated Gmail TLS notifications |
 
 ---
