@@ -77,7 +77,7 @@ flowchart LR
     end
 
     subgraph Storage["Persistence Layer"]
-        DB[("SQLite WAL (nestfix.db)")]
+        DB[("SQLite WAL - nestfix.db")]
         Alembic["Alembic Migrations (migrations/)"]
         Uploads["Document Store (static/uploads/)"]
     end
@@ -92,7 +92,7 @@ flowchart LR
     AdminUI --> Verify
     Verify --> DB
     Verify --> SMTP
-    Alembic -.->|"Schema Evolution"| DB
+    Alembic -.->|Schema Evolution| DB
     Auth <--> DB
 
     style Landing fill:#7c2d12,stroke:#fb923c,color:#ffffff
